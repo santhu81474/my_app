@@ -1,0 +1,10 @@
+{
+    "cSpell.words": [
+        "allprojects",
+        "attendence",
+        "buildscript",
+        "subprojects"
+    ],
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "debug.javascript.autoAttachFilter": "always"
+}
